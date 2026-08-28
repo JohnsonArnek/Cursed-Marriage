@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "cursed-marriage-api",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-08-26",
+  "observability": {
+    "enabled": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "cursed-marriage",
+      "database_id": "03b61203-20fe-433e-bb3a-e13207abb726",
+      "migrations_dir": "migrations"
+    }
+  ]
+}

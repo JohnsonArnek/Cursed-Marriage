@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "cursed_marriage",
+  "version": "${version}",
+  "name": "Cursed Marriage",
+  "description": "Client-side marriage, adoption, and optional Cloudflare-backed family sync.",
+  "authors": ["Cursed Marriage contributors"],
+  "contact": {
+    "homepage": "https://github.com/JohnsonArnek/Cursed-Marriage",
+    "sources": "https://github.com/JohnsonArnek/Cursed-Marriage",
+    "issues": "https://github.com/JohnsonArnek/Cursed-Marriage/issues"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.cursedmarriage.client.CursedMarriageClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "cursed-marriage-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "check": "npm run typecheck && npm test",
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.node.json",
+    "test": "vitest run",
+    "dev": "wrangler dev",
+    "types": "wrangler types worker-configuration.d.ts",
+    "db:migrate:local": "wrangler d1 migrations apply cursed-marriage --local",
+    "db:migrate:remote": "wrangler d1 migrations apply cursed-marriage --remote",
+    "deploy": "npm run db:migrate:remote && wrangler deploy",
+    "deploy:worker": "wrangler deploy"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-plugin": "1.1.1",
+    "@cloudflare/workers-types": "5.20260827.1",
+    "@types/node": "26.4.0",
+    "typescript": "7.0.2",
+    "vitest": "4.1.11",
+    "wrangler": "4.127.0"
+  },
+  "optionalDependencies": {
+    "@rolldown/binding-win32-x64-msvc": "1.2.6"
+  }
+}
