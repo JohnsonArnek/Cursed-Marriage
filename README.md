@@ -5,6 +5,7 @@ family bookkeeping. It can run entirely locally, or use the included
 Cloudflare Worker and D1 database so relationships stay synchronized while
 players are offline.
 
+[Modrinth](https://modrinth.com/mod/cursed-marriage). (Unlisted because it is AI made rule 6.2b)
 [Download releases](https://github.com/JohnsonArnek/Cursed-Marriage/releases) ·
 [Report an issue](https://github.com/JohnsonArnek/Cursed-Marriage/issues) ·
 [Source code](https://github.com/JohnsonArnek/Cursed-Marriage)
